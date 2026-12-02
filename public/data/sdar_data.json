@@ -1,14 +1,14 @@
 {
   "meta": {
-    "last_updated": "2026-11-01T21:44:31.306342",
+    "last_updated": "2026-12-02T14:54:33.400584",
     "source": "SDAR / 10K Research",
-    "latest_report_period": "2026-10"
+    "latest_report_period": "2026-11"
   },
   "data_available": true,
-  "report_url": "https://sdar.stats.10kresearch.com/docs/mmi/2026-10/x/report?src=page",
+  "report_url": "https://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report?src=page",
   "current_period": {
-    "report_date": "2026-10",
-    "report_url": "https://sdar.stats.10kresearch.com/docs/mmi/2026-10/x/report?src=page",
+    "report_date": "2026-11",
+    "report_url": "https://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report?src=page",
     "status": "available",
     "summary": {
       "detached_median": null,
