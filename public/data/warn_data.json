@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-03T08:33:41.528161",
+    "generated": "2026-12-04T15:34:45.309431",
     "county": "San Diego",
-    "total_notices": 36,
-    "total_employees_affected": 2059
+    "total_notices": 37,
+    "total_employees_affected": 2107
   },
   "notices": [
     {
@@ -401,6 +401,17 @@
       "notice_type": "Closure Permanent",
       "region": "South County",
       "neighborhood": "Chula Vista"
+    },
+    {
+      "notice_id": "1e28595f",
+      "company_name": "Sempra Services Corporation",
+      "city": "San Diego",
+      "zipcode": "92101",
+      "employees_affected": 48,
+      "layoff_date": "2027-01-18",
+      "notice_type": "Layoff Permanent",
+      "region": "Urban San Diego",
+      "neighborhood": "Downtown"
     }
   ],
   "risk_scores": {
@@ -472,11 +483,12 @@
       ]
     },
     "92101": {
-      "score": 11,
+      "score": 21,
       "risk_level": "Low",
-      "total_employees": 59,
+      "total_employees": 107,
       "factors": [
-        "59 employees affected"
+        "59 employees affected",
+        "48 employees affected"
       ]
     },
     "91914": {
@@ -541,8 +553,8 @@
       "total_employees": 274
     },
     "Urban San Diego": {
-      "notice_count": 1,
-      "total_employees": 59
+      "notice_count": 2,
+      "total_employees": 107
     },
     "South County": {
       "notice_count": 2,
