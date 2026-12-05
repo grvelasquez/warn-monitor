@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-04T15:34:44.573609",
+    "generated": "2026-12-05T16:01:12.967218",
     "source": "FRED (Federal Reserve Economic Data)",
     "lastUpdate": "2026-12-03"
   },
@@ -99,5 +99,5 @@
   "sanDiego": {
     "unemploymentRate": 4.4
   },
-  "treasury10yr": 5.07
+  "treasury10yr": 5.08
 }
