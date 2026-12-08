@@ -141,7 +141,17 @@ def calculate_risk_score(employees: int, notice_type: str) -> tuple:
 def fetch_warn_data():
     """Download WARN data from California EDD."""
     print(f"Downloading WARN data from {WARN_URL}")
-    response = requests.get(WARN_URL, timeout=60)
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/octet-stream,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://edd.ca.gov/en/jobs_and_training/Layoffs_and_WARN",
+    }
+    response = requests.get(WARN_URL, headers=headers, timeout=60)
     response.raise_for_status()
     return response.content
 
