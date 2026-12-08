@@ -28,16 +28,19 @@ jobs:
           
       - name: Fetch FRED lending data
         run: |
-          python scripts/fetch_lending_data.py
+          python scripts/fetch_lending_data.py || echo "Lending data fetch failed, keeping existing data"
           
       - name: Fetch WARN layoff data
         run: |
-          python scripts/fetch_warn_data.py
+          python scripts/fetch_warn_data.py || echo "WARN data fetch failed (EDD may block cloud runner IPs), keeping existing data"
           
       - name: Commit and push if changed
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add public/data/lending_data.json public/data/warn_data.json
-          git diff --staged --quiet || git commit -m "chore: Update daily data (lending + WARN) [automated]"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: Update daily data (lending + WARN) [automated]"
+            git pull --rebase
+            git push
+          fi
