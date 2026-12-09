@@ -615,11 +615,11 @@ export default function SupplyDashboard() {
                                 <div className="p-2 bg-indigo-500/20 rounded-lg">
                                     <Sparkles className="w-6 h-6 text-indigo-400" />
                                 </div>
-                                <h3 className="text-2xl font-bold text-white">AI Executive Summary: Supply Stabilizes as Demand Cools</h3>
+                                <h3 className="text-2xl font-bold text-white">AI Executive Summary: Inventory Rebuilds as Demand Cools</h3>
                             </div>
                             <p className="text-slate-300 leading-relaxed text-lg">
-                                The San Diego housing market in October 2026 marks a <strong className="text-indigo-400">turn in the supply story</strong> —
-                                total inventory edged up <span className="text-amber-400 font-bold">+1.4%</span> YoY to 5,717 active listings as condo supply climbed (<span className="text-amber-400 font-bold">+8.4%</span>) and the single-family decline eased to just <span className="text-rose-400 font-bold">-4.1%</span>. At the same time, buyer activity pulled back sharply: October pending sales fell <span className="text-rose-400 font-bold">25.4%</span> for single-family and <span className="text-rose-400 font-bold">24.9%</span> for condos versus a year ago. Prices have not cracked — single-family medians rose <span className="text-emerald-400 font-bold">+6.5%</span> to $1,065,000 while condos held flat (<span className="text-amber-400 font-bold">-0.2%</span>) — but the market is clearly <strong className="text-amber-400">losing momentum</strong> heading into winter.
+                                The San Diego housing market in November 2026 shows a <strong className="text-indigo-400">broad inventory rebuild</strong> —
+                                total active listings jumped <span className="text-amber-400 font-bold">+10.7%</span> YoY to 5,557 as both single-family (<span className="text-amber-400 font-bold">+9.9%</span>) and condo supply (<span className="text-amber-400 font-bold">+11.8%</span>) expanded. At the same time, buyer activity stayed muted heading into year-end: November pending sales fell <span className="text-rose-400 font-bold">14.8%</span> for single-family and <span className="text-rose-400 font-bold">25.3%</span> for condos versus a year ago. Pricing remains resilient — single-family medians held flat (<span className="text-amber-400 font-bold">0.0%</span>) at $1,050,000 while condos rose <span className="text-emerald-400 font-bold">+2.6%</span> to $677,449 — giving buyers <strong className="text-amber-400">more selection without broad price cuts</strong>.
                             </p>
                         </div>
 
@@ -629,34 +629,34 @@ export default function SupplyDashboard() {
                             <div className="bg-slate-800/40 rounded-xl border border-slate-700/50 p-6 hover:bg-slate-800/60 transition-colors">
                                 <h4 className="flex items-center gap-2 text-lg font-semibold text-rose-400 mb-4">
                                     <Package className="w-5 h-5" />
-                                    1. Inventory Stabilizes
+                                    1. Inventory Rebuilds
                                 </h4>
-                                <p className="text-sm text-slate-400 mb-3">The steep year-over-year inventory declines have run their course.</p>
+                                <p className="text-sm text-slate-400 mb-3">Active supply is now growing at a double-digit pace year-over-year.</p>
                                 <ul className="space-y-3 text-sm text-slate-300">
                                     <li className="flex gap-2">
                                         <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Total Inventory:</strong> Up <span className="text-amber-400 font-bold">1.4%</span> YoY.
-                                            5,717 active listings vs 5,640 last year.
-                                        </span>
-                                    </li>
-                                    <li className="flex gap-2">
-                                        <span className="text-rose-400 font-bold min-w-[12px]">•</span>
-                                        <span>
-                                            <strong className="text-white">Single-Family:</strong> Down a modest <span className="text-rose-400">4.1%</span> to 3,054 units,
-                                            with months of supply unchanged at 2.6 months.
+                                            <strong className="text-white">Total Inventory:</strong> Up <span className="text-amber-400 font-bold">10.7%</span> YoY.
+                                            5,557 active listings vs 5,018 last year.
                                         </span>
                                     </li>
                                     <li className="flex gap-2">
                                         <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Condo Supply:</strong> Rose <span className="text-amber-400">8.4%</span> to 2,663 units — reaching 4.0 months of supply, the edge of balanced territory.
+                                            <strong className="text-white">Single-Family:</strong> Rose <span className="text-amber-400">9.9%</span> to 3,022 units,
+                                            lifting months of supply from 2.3 to 2.6 months.
+                                        </span>
+                                    </li>
+                                    <li className="flex gap-2">
+                                        <span className="text-amber-400 font-bold min-w-[12px]">•</span>
+                                        <span>
+                                            <strong className="text-white">Condo Supply:</strong> Climbed <span className="text-amber-400">11.8%</span> to 2,535 units — reaching 3.9 months of supply, right at the edge of balanced territory.
                                         </span>
                                     </li>
                                 </ul>
                                 <div className="mt-4 p-3 bg-slate-900/50 rounded-lg border border-slate-700/50 text-xs text-slate-400">
                                     <strong className="text-slate-300">Context:</strong> A balanced market is 4–6 months of supply. Single-family homes remain
-                                    firmly a seller's market, while condos have reached the low end of balanced.
+                                    a seller's market, while condos sit right on the doorstep of balance.
                                 </div>
                             </div>
 
@@ -666,25 +666,25 @@ export default function SupplyDashboard() {
                                     <DollarSign className="w-5 h-5" />
                                     2. Pricing Holds Firm
                                 </h4>
-                                <p className="text-sm text-slate-400 mb-3">Prices haven't followed demand lower — yet.</p>
+                                <p className="text-sm text-slate-400 mb-3">Prices are holding steady despite higher inventory and slower sales.</p>
                                 <ul className="space-y-3 text-sm text-slate-300">
                                     <li className="flex gap-2">
                                         <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Overall Median:</strong> Single-family rose <span className="text-emerald-400">+6.5%</span> to $1,065,000 YoY; condos were flat <span className="text-amber-400">-0.2%</span> at $658,000.
+                                            <strong className="text-white">Overall Median:</strong> Single-family held flat <span className="text-amber-400">0.0%</span> at $1,050,000 YoY; condos rose <span className="text-emerald-400">+2.6%</span> to $677,449.
                                         </span>
                                     </li>
                                     <li className="flex gap-2">
                                         <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Condo Plateau:</strong> With condo inventory up 8.4% and pending sales down 24.9%, condo pricing has stalled as buyers gain options.
+                                            <strong className="text-white">Selective Buyers:</strong> With condo inventory up 11.8% and pending sales down 25.3%, buyers have more room to negotiate even as closed medians ticked higher.
                                         </span>
                                     </li>
                                     <li className="flex gap-2">
                                         <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                         <span>
                                             <strong className="text-white">Negotiation Power:</strong> Pct of List Price at
-                                            <span className="text-emerald-400 font-bold"> 98.8%</span> in the $750K–$1M range, edging up from 98.5% last year — well-priced homes still sell near asking.
+                                            <span className="text-emerald-400 font-bold"> 98.8%</span> in the $750K–$1M range, up from 98.5% last year — well-priced homes still sell near asking.
                                         </span>
                                     </li>
                                 </ul>
@@ -696,19 +696,19 @@ export default function SupplyDashboard() {
                                     <Clock className="w-5 h-5" />
                                     3. Sales Velocity & Volume
                                 </h4>
-                                <p className="text-sm text-slate-400 mb-3">October demand fell off sharply year-over-year.</p>
+                                <p className="text-sm text-slate-400 mb-3">November transaction volume contracted across both segments.</p>
                                 <ul className="space-y-3 text-sm text-slate-300">
                                     <li className="flex gap-2">
                                         <span className="text-rose-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Closed Sales:</strong> October closings fell <span className="text-rose-400">24.1%</span> (single-family) and <span className="text-rose-400">21.3%</span> (condos) YoY; rolling 12-month volume slipped <span className="text-rose-400">1.4%</span> to 22,471.
+                                            <strong className="text-white">Closed Sales:</strong> November closings fell <span className="text-rose-400">16.5%</span> (single-family) and <span className="text-rose-400">29.4%</span> (condos) YoY; rolling 12-month volume slipped <span className="text-rose-400">2.6%</span> to 22,166.
                                         </span>
                                     </li>
                                     <li className="flex gap-2">
                                         <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Days on Market:</strong> Mostly steady — $750K–$1M homes went from 35 to <span className="text-white font-bold">36 days</span> (+2.9%),
-                                            while single-family DOM overall fell to 39 days.
+                                            <strong className="text-white">Days on Market:</strong> Split by segment — $750K–$1M homes went from 35 to <span className="text-white font-bold">36 days</span> (+2.9%),
+                                            while single-family DOM overall improved to 38 days (-11.6%).
                                         </span>
                                     </li>
                                 </ul>
@@ -719,7 +719,7 @@ export default function SupplyDashboard() {
                                     </div>
                                     <div className="flex justify-between text-sm">
                                         <span className="text-slate-400">Slowest Sellers ($5M+):</span>
-                                        <span className="text-rose-400 font-mono">77 days</span>
+                                        <span className="text-rose-400 font-mono">74 days</span>
                                     </div>
                                 </div>
                             </div>
@@ -730,24 +730,24 @@ export default function SupplyDashboard() {
                                     <TrendingUp className="w-5 h-5" />
                                     4. The Resilient High-End Market
                                 </h4>
-                                <p className="text-sm text-slate-400 mb-3">The top of the market is bucking the broader slowdown.</p>
+                                <p className="text-sm text-slate-400 mb-3">Luxury sales continue growing even as high-end inventory expands.</p>
                                 <ul className="space-y-3 text-sm text-slate-300">
                                     <li className="flex gap-2">
                                         <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Sales Surge:</strong> Closed Sales for $5M+ rose <span className="text-emerald-400">+20.5%</span> YoY (249 → 300).
+                                            <strong className="text-white">Sales Growth:</strong> Closed Sales for $5M+ rose <span className="text-emerald-400">+10.0%</span> YoY (260 → 286).
+                                        </span>
+                                    </li>
+                                    <li className="flex gap-2">
+                                        <span className="text-amber-400 font-bold min-w-[12px]">•</span>
+                                        <span>
+                                            <strong className="text-white">Inventory:</strong> The $5M+ bracket inventory <span className="text-amber-400">climbed</span> 16.1% YoY (193 → 224).
                                         </span>
                                     </li>
                                     <li className="flex gap-2">
                                         <span className="text-rose-400 font-bold min-w-[12px]">•</span>
                                         <span>
-                                            <strong className="text-white">Inventory:</strong> The $5M+ bracket inventory <span className="text-rose-400">dipped</span> 2.7% YoY (221 → 215).
-                                        </span>
-                                    </li>
-                                    <li className="flex gap-2">
-                                        <span className="text-gray-400 font-bold min-w-[12px]">•</span>
-                                        <span>
-                                            <strong className="text-white">Price Strength:</strong> Large homes (6,001+ Sq Ft) median price edged up <span className="text-emerald-400">+1.3%</span> to $5,930,000.
+                                            <strong className="text-white">Price Normalization:</strong> Large homes (6,001+ Sq Ft) median price dipped <span className="text-rose-400">-1.5%</span> to $5,860,000.
                                         </span>
                                     </li>
                                 </ul>
@@ -762,17 +762,17 @@ export default function SupplyDashboard() {
                             </h4>
                             <div className="grid md:grid-cols-3 gap-4">
                                 <div className="bg-slate-900/50 p-4 rounded-lg border border-slate-700/50">
-                                    <div className="text-xs text-amber-400 uppercase tracking-wider mb-2 font-bold">The "Supply Turn"</div>
-                                    <div className="text-2xl font-bold text-white mb-1">5,640 → 5,717</div>
+                                    <div className="text-xs text-amber-400 uppercase tracking-wider mb-2 font-bold">The "Inventory Rebuild"</div>
+                                    <div className="text-2xl font-bold text-white mb-1">5,018 → 5,557</div>
                                     <div className="text-sm text-slate-400">
-                                        "Choice is finally improving. Overall options are up <span className="text-amber-400 font-bold">1.4%</span>, led by condos."
+                                        "Buyer choice is expanding rapidly. Overall inventory is up <span className="text-amber-400 font-bold">10.7%</span> YoY across both segments."
                                     </div>
                                 </div>
                                 <div className="bg-slate-900/50 p-4 rounded-lg border border-slate-700/50">
                                     <div className="text-xs text-blue-400 uppercase tracking-wider mb-2 font-bold">The "Demand Pullback"</div>
-                                    <div className="text-2xl font-bold text-white mb-1">-25.4%</div>
+                                    <div className="text-2xl font-bold text-white mb-1">-14.8%</div>
                                     <div className="text-sm text-slate-400">
-                                        Single-family pending sales vs October 2025. Fewer buyers are writing offers heading into winter.
+                                        Single-family pending sales vs November 2025 (condos down 25.3%). Fewer buyers are writing offers into year-end.
                                     </div>
                                 </div>
                                 <div className="bg-slate-900/50 p-4 rounded-lg border border-slate-700/50">

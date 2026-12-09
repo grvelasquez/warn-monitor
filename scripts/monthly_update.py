@@ -100,7 +100,7 @@ def download_all(period, month_dir):
         else:
             fail += 1
             failed.append(slug)
-        time.sleep(0.4)
+        time.sleep(2.5)
     print(f"LMU per-zip: downloaded {ok}, skipped {skip}, failed {fail}")
     if failed:
         print("  FAILED:", ", ".join(failed))

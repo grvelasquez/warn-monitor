@@ -2528,5 +2528,27 @@
       "daysOnMarket": 46,
       "newListings": 1091
     }
+  },
+  {
+    "period": "2026-11",
+    "year": 2026,
+    "month": 11,
+    "monthName": "November",
+    "detached": {
+      "medianPrice": 1050000,
+      "closedSales": 863,
+      "inventory": 3022,
+      "monthsSupply": 2.6,
+      "daysOnMarket": 38,
+      "newListings": 1265
+    },
+    "attached": {
+      "medianPrice": 677449,
+      "closedSales": 450,
+      "inventory": 2535,
+      "monthsSupply": 3.9,
+      "daysOnMarket": 51,
+      "newListings": 775
+    }
   }
 ]

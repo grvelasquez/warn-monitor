@@ -543,6 +543,7 @@ export default function LenderMediatedDashboard() {
                                             { date: '05-2026', value: 359 },
                                             { date: '06-2026', value: 338 },
                                             { date: '10-2026', value: 421 },
+                                            { date: '11-2026', value: 444 },
                                         ]}
                                         margin={{ top: 5, right: 30, left: 20, bottom: 5 }}
                                     >
@@ -558,7 +559,7 @@ export default function LenderMediatedDashboard() {
                                             stroke="#94a3b8"
                                             tick={{ fill: '#94a3b8' }}
                                             axisLine={{ stroke: '#475569' }}
-                                            domain={[0, 450]}
+                                            domain={[0, 500]}
                                         />
                                         <RechartsTooltip
                                             contentStyle={{
@@ -608,11 +609,11 @@ export default function LenderMediatedDashboard() {
                                     <div className="p-2 bg-indigo-500/10 rounded-lg">
                                         <Sparkles className="w-5 h-5 text-indigo-400" />
                                     </div>
-                                    <h3 className="text-xl font-bold text-white">AI Executive Summary: October 2026 Analysis</h3>
+                                    <h3 className="text-xl font-bold text-white">AI Executive Summary: November 2026 Analysis</h3>
                                 </div>
                                 <p className="text-slate-300 leading-relaxed text-lg">
-                                    The October 2026 report shows a <strong className="text-white">sharp expansion in lender-mediated supply led by condos and townhomes</strong>.
-                                    Total LM inventory surged <span className="text-amber-400">+35.4%</span> YoY to 421 units (up from 311), pushing its share of total supply from 5.5% to 7.4%. Because attached units now outnumber single-family homes in the distressed pool, the all-property LM median dropped <span className="text-red-400">-6.3%</span> to $750K while traditional prices rose <span className="text-emerald-400">+4.5%</span> to $925K — widening the distressed discount for value-oriented buyers.
+                                    The November 2026 report shows <strong className="text-white">lender-mediated supply accelerating further across both segments</strong>.
+                                    Total LM inventory surged <span className="text-amber-400">+42.8%</span> YoY to 444 units (up from 311), pushing its share of total supply from 6.2% to 8.0%. Even with attached units leading the surge, the all-property LM median climbed <span className="text-emerald-400">+10.1%</span> to $852.5K while traditional prices rose <span className="text-emerald-400">+2.2%</span> to $910K — narrowing the distressed discount as LM closings picked up.
                                 </p>
                             </div>
 
@@ -625,30 +626,30 @@ export default function LenderMediatedDashboard() {
                                         <Package className="w-5 h-5" />
                                         1. Inventory & Listings
                                     </h4>
-                                    <p className="text-sm text-slate-400 mb-3">Condo distress jumps sharply; single-family ticks up modestly.</p>
+                                    <p className="text-sm text-slate-400 mb-3">Condo distress stays elevated; single-family LM supply accelerates.</p>
                                     <ul className="space-y-3 text-sm text-slate-300">
                                         <li className="flex gap-2">
                                             <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">New Listings:</strong> Rose <span className="text-emerald-400">15.3%</span> YoY (144 to 166 LM units).
+                                                <strong className="text-white">New Listings:</strong> Jumped <span className="text-emerald-400">28.0%</span> YoY (118 to 151 LM units).
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
                                             <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">Single-Family:</strong> Edged up <span className="text-amber-400">3.4%</span> (174 to 180 units, 5.9% share).
+                                                <strong className="text-white">Single-Family:</strong> Rose <span className="text-amber-400">19.5%</span> (169 to 202 units, 6.7% share).
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
                                             <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">Condos:</strong> Surged <span className="text-emerald-400">75.9%</span> from 137 to 241 units (9.0% of condo supply).
+                                                <strong className="text-white">Condos:</strong> Surged <span className="text-emerald-400">70.4%</span> from 142 to 242 units (9.5% of condo supply).
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
                                             <span className="text-blue-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">Market Share:</strong> Climbed to 7.4% of total inventory (from 5.5%).
+                                                <strong className="text-white">Market Share:</strong> Climbed to 8.0% of total inventory (from 6.2%).
                                             </span>
                                         </li>
                                     </ul>
@@ -660,30 +661,30 @@ export default function LenderMediatedDashboard() {
                                         <DollarSign className="w-5 h-5" />
                                         2. Sales & Pricing Dynamics
                                     </h4>
-                                    <p className="text-sm text-slate-400 mb-3">Condo discounts widen while single-family LM prices climb.</p>
+                                    <p className="text-sm text-slate-400 mb-3">LM pricing firmed across both segments as closings rose.</p>
                                     <ul className="space-y-3 text-sm text-slate-300">
                                         <li className="flex gap-2">
-                                            <span className="text-red-400 font-bold min-w-[12px]">•</span>
+                                            <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">Median Price:</strong> All-property LM median fell <span className="text-red-400">6.3%</span> to $750,000 vs $925,000 traditional (+4.5%).
+                                                <strong className="text-white">Median Price:</strong> All-property LM median rose <span className="text-emerald-400">10.1%</span> to $852,500 vs $910,000 traditional (+2.2%).
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
                                             <span className="text-amber-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">The Gap:</strong> Single-family LM at $940K vs $1,067,500 traditional; condos at $486,750 vs $670,000 traditional.
+                                                <strong className="text-white">The Gap:</strong> Single-family LM at $992K vs $1,060,000 traditional; condos at $615,000 vs $689,900 traditional.
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
                                             <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">By Segment:</strong> SF LM price rose <span className="text-emerald-400">7.7%</span> to $940K; Condos fell <span className="text-red-400">16.1%</span> to $486,750.
+                                                <strong className="text-white">By Segment:</strong> SF LM price rose <span className="text-emerald-400">3.3%</span> to $992K; Condos jumped <span className="text-emerald-400">18.3%</span> to $615,000.
                                             </span>
                                         </li>
                                         <li className="flex gap-2">
-                                            <span className="text-red-400 font-bold min-w-[12px]">•</span>
+                                            <span className="text-emerald-400 font-bold min-w-[12px]">•</span>
                                             <span>
-                                                <strong className="text-white">Closed Sales:</strong> LM closings fell <span className="text-red-400">20.8%</span> to 84 units (5.2% of market, vs 5.1% last year).
+                                                <strong className="text-white">Closed Sales:</strong> LM closings rose <span className="text-emerald-400">10.3%</span> to 86 units (6.5% of market, vs 4.7% last year).
                                             </span>
                                         </li>
                                     </ul>
@@ -700,21 +701,21 @@ export default function LenderMediatedDashboard() {
                                             <div className="text-xs text-slate-400 uppercase tracking-wider mb-2">Highest Share ({rp.label})</div>
                                             <div className="space-y-2">
                                                 <div className="flex justify-between text-sm">
-                                                    <span className="text-white">92173 (San Ysidro)</span>
-                                                    <span className="text-amber-400 font-mono">16.7%</span>
+                                                    <span className="text-white">92154 (Nestor)</span>
+                                                    <span className="text-amber-400 font-mono">20.8%</span>
                                                 </div>
                                                 <div className="flex justify-between text-sm">
-                                                    <span className="text-white">91934 (Jacumba)</span>
-                                                    <span className="text-amber-400 font-mono">16.7%</span>
+                                                    <span className="text-white">91945 (Lemon Grove)</span>
+                                                    <span className="text-amber-400 font-mono">20.8%</span>
                                                 </div>
                                                 <div className="flex justify-between text-sm">
-                                                    <span className="text-white">92128 (Rancho Bernardo East)</span>
-                                                    <span className="text-amber-400 font-mono">15.6%</span>
+                                                    <span className="text-white">91913 (Chula Vista – Eastlake)</span>
+                                                    <span className="text-amber-400 font-mono">17.9%</span>
                                                 </div>
                                             </div>
                                         </div>
                                         <div className="text-sm text-slate-300">
-                                            <strong className="text-emerald-400">Zero LM Inventory (14 zips):</strong> Boulevard (91905), Descanso (91916), Potrero (91963), Bonsall (92003), Cardiff (92007), and 9 others.
+                                            <strong className="text-emerald-400">Zero LM Inventory (19 zips):</strong> Boulevard (91905), Campo (91906), Descanso (91916), Jacumba (91934), Potrero (91963), and 14 others.
                                         </div>
                                     </div>
                                 </div>
@@ -728,15 +729,15 @@ export default function LenderMediatedDashboard() {
                                     <ul className="space-y-4 text-sm text-slate-300">
                                         <li className="relative pl-4 border-l-2 border-purple-500/50">
                                             <strong className="block text-white mb-1">Condo Distress Surge</strong>
-                                            Attached LM inventory jumped 75.9% YoY to 241 units (9.0% share), with median prices down 16.1% to $486,750.
+                                            Attached LM inventory jumped 70.4% YoY to 242 units (9.5% share), while condo LM medians rebounded 18.3% to $615,000.
                                         </li>
                                         <li className="relative pl-4 border-l-2 border-purple-500/50">
-                                            <strong className="block text-white mb-1">Upper-Tier LM Edging Up</strong>
-                                            $1.25M+ LM inventory ticked up 4.8% YoY (84 → 88 units), keeping high-end distressed supply steady.
+                                            <strong className="block text-white mb-1">Upper-Tier LM Expanding</strong>
+                                            $1.25M+ LM inventory rose 16.0% YoY (75 → 87 units), adding more distressed listings in upper price brackets.
                                         </li>
                                         <li className="relative pl-4 border-l-2 border-purple-500/50">
-                                            <strong className="block text-white mb-1">Widening Overall Discount</strong>
-                                            LM all-property median ($750K) now sits ~19% below traditional ($925K), driven by the heavier condo mix.
+                                            <strong className="block text-white mb-1">Narrowing Overall Discount</strong>
+                                            LM all-property median ($852.5K) now sits ~6.3% below traditional ($910K), as LM prices rose 10.1% YoY alongside a 10.3% gain in LM closings.
                                         </li>
                                     </ul>
                                 </div>
