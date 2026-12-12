@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-10T23:41:19.222359",
+    "generated": "2026-12-12T00:02:00.716525",
     "source": "FRED (Federal Reserve Economic Data)",
     "lastUpdate": "2026-12-10"
   },
@@ -8,8 +8,8 @@
     "rate30": 7.23,
     "rate15": 6.51,
     "fedFunds": 3.88,
-    "jumboRate": 7.3,
-    "fhaRate": 7.04,
+    "jumboRate": 7.58,
+    "fhaRate": 7.01,
     "vaRate": 6.82
   },
   "weekChange": {
@@ -69,7 +69,7 @@
       "date": "2026-09",
       "rate30": 6.71,
       "rate15": 6.04,
-      "jumboRate": 7.562
+      "jumboRate": 7.359
     },
     {
       "date": "2026-10",
@@ -99,5 +99,5 @@
   "sanDiego": {
     "unemploymentRate": 4.4
   },
-  "treasury10yr": 4.92
+  "treasury10yr": 4.93
 }

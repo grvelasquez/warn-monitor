@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-08T12:18:24.850764",
+    "generated": "2026-12-12T00:02:01.291149",
     "county": "San Diego",
-    "total_notices": 37,
-    "total_employees_affected": 2107
+    "total_notices": 38,
+    "total_employees_affected": 2109
   },
   "notices": [
     {
@@ -412,6 +412,17 @@
       "notice_type": "Layoff Permanent",
       "region": "Urban San Diego",
       "neighborhood": "Downtown"
+    },
+    {
+      "notice_id": "186ac5ce",
+      "company_name": "Sapporo U.S.A.",
+      "city": "Escondido",
+      "zipcode": "92029",
+      "employees_affected": 2,
+      "layoff_date": "2027-02-08",
+      "notice_type": "Closure Permanent",
+      "region": "North County Inland",
+      "neighborhood": "Escondido"
     }
   ],
   "risk_scores": {
@@ -444,9 +455,9 @@
       ]
     },
     "92029": {
-      "score": 74,
+      "score": 75,
       "risk_level": "Critical",
-      "total_employees": 274,
+      "total_employees": 276,
       "factors": [
         "6 employees affected",
         "Plant closure",
@@ -549,8 +560,8 @@
       "total_employees": 1291
     },
     "North County Inland": {
-      "notice_count": 9,
-      "total_employees": 274
+      "notice_count": 10,
+      "total_employees": 276
     },
     "Urban San Diego": {
       "notice_count": 2,
