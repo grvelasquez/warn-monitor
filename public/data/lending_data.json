@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-20T12:58:51.031189",
+    "generated": "2026-12-21T16:29:17.927003",
     "source": "FRED (Federal Reserve Economic Data)",
     "lastUpdate": "2026-12-17"
   },
@@ -8,9 +8,9 @@
     "rate30": 7.15,
     "rate15": 6.55,
     "fedFunds": 3.88,
-    "jumboRate": 7.16,
-    "fhaRate": 7.04,
-    "vaRate": 6.8
+    "jumboRate": 7.29,
+    "fhaRate": 6.94,
+    "vaRate": 6.81
   },
   "weekChange": {
     "rate30": -0.08,
@@ -75,7 +75,7 @@
       "date": "2026-10",
       "rate30": 7.28,
       "rate15": 6.6,
-      "jumboRate": 7.528
+      "jumboRate": 7.374
     },
     {
       "date": "2026-11",
