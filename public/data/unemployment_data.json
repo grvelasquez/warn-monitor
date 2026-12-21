@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated": "2026-12-15T13:09:37.583198",
+    "generated": "2026-12-21T23:27:42.657608",
     "source": "California EDD - Local Area Unemployment Statistics (LAUS)",
     "area": "San Diego County",
-    "lastUpdate": "2026-10"
+    "lastUpdate": "2026-11"
   },
-  "currentRate": 4.4,
+  "currentRate": 4.1,
   "history": [
     {
       "date": "2023-09",
@@ -14,10 +14,6 @@
     {
       "date": "2023-10",
       "rate": 4.1
-    },
-    {
-      "date": "2023-11",
-      "rate": 4.0
     },
     {
       "date": "2024-01",
@@ -150,6 +146,10 @@
     {
       "date": "2026-10",
       "rate": 4.4
+    },
+    {
+      "date": "2026-11",
+      "rate": 4.1
     }
   ]
 }
